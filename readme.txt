@@ -57,7 +57,7 @@ Requires [{eac}Doojigger](https://eacDoojigger.earthasylum.com/) v3.1+
 
 +	Reworked `__construct()` / `initialize()` code for better optimization.
 +	Update minimum requirements.
-+   Compatible with WordPress 7.2 and {eac}Doojigger 3.4.
++	Compatible with WordPress 7.2 and {eac}Doojigger 3.4.
 +	Edited some docblocks/comments for better documentation.
 
 = Version 1.3.7 – November 18, 2026 =
